@@ -34,8 +34,8 @@ function ItemForm({ initialValues, onSubmit, submitText }) {
       <label>Item Amount</label>
       <input
         type="number"
-        name="price"
-        value={formData.price}
+        name="amount"
+        value={formData.amount}
         onChange={handleChange}
         required
       />
